@@ -115,6 +115,7 @@ const sepehr = {
 </div>
 
 - Docker & Docker Compose
+- Nginx & Reverse Proxy
 - Linux Environments
 - Computer Networking
 - Development Infrastructure
@@ -191,7 +192,7 @@ const sepehr = {
 - Advanced Backend Engineering
 - Software Architecture & Distributed Systems
 - System Design & Scalability
-- Infrastructure & Linux
+- Infrastructure, Nginx & Linux
 - Machine Learning & Artificial Intelligence
 
 ---
