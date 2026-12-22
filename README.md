@@ -45,7 +45,7 @@ const sepehr = {
   role: "Software Developer",
 
   languages: [
-    "TypeScript",
+    "TypeScript",//(JavaScript SuperSet not a language)
     "JavaScript",
     "Java",
     "C++",
